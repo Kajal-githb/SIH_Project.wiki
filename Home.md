@@ -1,49 +1,50 @@
- AI Based Delivery Application
- Team Members: 
+ # AI Based Delivery Application
+##  Team Members: 
 1.Shubham Verma (Team Leader)
 2.Kajal Kumari
 3.Romit Dubey
 4.Sumit Raj
 5.Siddharth Raj
 6.Himanshu Tiwari
- Purpose of the Project:
+ ## Purpose of the Project:
 The purpose of this project is to create a delivery website that simplifies the process of booking and tracking deliveries. It aims to provide real-time updates and a user-friendly interface to enhance user experience and efficiency.
 
 or 
 Objective:
 The purpose of this project is to develop a delivery website that revolutionizes how users book and track deliveries by providing:
 
-1. Streamlined Booking Process: 
+## 1. Streamlined Booking Process: 
 Simplifies scheduling deliveries with intuitive forms and minimal steps.
 
 
-2. Real-Time Updates: 
+## 2. Real-Time Updates: 
 Enables users to track their deliveries live, ensuring transparency and reliability.
 
 
-3. User-Friendly Interface:
+## 3. User-Friendly Interface:
  Offers a seamless, accessible, and visually appealing design to enhance the user experience.
 Technologies Used:
- React, CSS, JavaScript, Node.js 
+##  React, CSS, JavaScript, Node.js 
 
- Features
-- User Registration/Login
+##  Features
+- ### User Registration/Login
  snap
-- Package Booking- Real
+-###  Package Booking- Real
  snap
--time Package Tracking
+-### time Package Tracking
 snap
-- Delivery Status Notifications
+- ### Delivery Status Notifications
 snap
-- Admin Panel for Delivery Management
+- ### Admin Panel for Delivery Management
 snap
 snap
 
-System Requirements
-1. Frontend Requirements
-Framework: 
+
+# System Requirements
+## 1. Frontend Requirements
+ Framework: 
 React
-Browser Compatibility:
+### Browser Compatibility:
  Supports modern browsers, including Google Chrome, Mozilla Firefox, Microsoft Edge, and Safari.
 2. Backend Requirements (if applicable)
 Framework:
