@@ -50,4 +50,11 @@ snap
 REST APIs for seamless communication between the client and server.
 ## 3. Hardware Requirements
   Minimum RAM: 4GB
-  ## ## ## Internet Connection: Stable and reliable internet connectivity is required for optimal performance.
+  Internet Connection: Stable and reliable internet connectivity is required for optimal performance.
+
+
+
+
+
+
+
