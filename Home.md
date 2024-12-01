@@ -41,7 +41,7 @@ snap
 
 
 # System Requirements
-## 1. Fr## ontend Requirements
+## 1. Frontend Requirements
   React Framework ,Browser Compatibility:
  Supports modern browsers, including Google Chrome, Mozilla Firefox, Microsoft Edge, and Safari.
 ## 2. Backend Requirements (if applicable)
