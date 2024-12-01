@@ -41,16 +41,13 @@ snap
 
 
 # System Requirements
-## 1. Frontend Requirements
- Framework: 
-React
-### Browser Compatibility:
+## 1. Fr## ontend Requirements
+  React Framework ,Browser Compatibility:
  Supports modern browsers, including Google Chrome, Mozilla Firefox, Microsoft Edge, and Safari.
-2. Backend Requirements (if applicable)
-Framework:
- Node.js
-APIs: 
+## 2. Backend Requirements (if applicable)
+ Framework:
+ Node.js,REST APIs.
 REST APIs for seamless communication between the client and server.
-3. Hardware Requirements
-Minimum RAM: 4GB
-Internet Connection: Stable and reliable internet connectivity is required for optimal performance.
+## 3. Hardware Requirements
+  Minimum RAM: 4GB
+  ## ## ## Internet Connection: Stable and reliable internet connectivity is required for optimal performance.
